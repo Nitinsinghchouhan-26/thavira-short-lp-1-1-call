@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>1:1 Gut Clarity Call · Thavira Health · ₹199</title>
+<meta name="claude:search" content="Dark mobile landing page variation for a gut health consultation call: condensed headlines with monospace body, dot-grid backgrounds, a circular gut video in an app window with orbiting tags, doctor cards, patient messages and videos, a paper receipt, numbered FAQs and a booking sheet. Payment and tracking are switched off in this preview.">
+<meta name="description" content="Bloating, acidity or constipation that keeps coming back? Book a 1:1 Gut Clarity Call with Thavira's doctors to understand what's behind your recurring gut issues.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/thavira-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://connect.facebook.net">
+<link rel="preload" as="image" href="images/gut-relief-poster.webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- ============================================================
+     THAVIRA LP SETTINGS: the ONLY block you normally need to edit.
+     See INSTALL-GUIDE.md, step 2.
+     ============================================================ -->
+<script>
+window.THV = {
+  // Meta Pixel IDs. Every browser event fires to all of them with the same event ID.
+  pixelIds: [],
+
+  // Google Tag Manager. Leave '' to skip. If your GTM container ALSO fires Meta Pixel
+  // tags, pause those for this page or every event will be counted twice.
+  gtmId: '',
+
+  // Conversions API Worker URL (INSTALL-GUIDE.md, step 4), e.g. 'https://capi.fitumy.in'.
+  // Leave '' until the Worker is live: the page then runs on the browser Pixel only.
+  capiUrl: '',
+
+  // Your existing order backend (same one pay1-1.fitumy.in uses today).
+  orderApi: '',
+
+  // Where buyers go after a successful payment.
+  thankYouUrl: 'https://fitumy.in/gccb-ty/',
+
+  // Your existing n8n webhooks (abandoned cart + payment success). Leave '' to skip.
+  n8nPendingUrl: '',
+  n8nSuccessUrl: '',
+
+  // WhatsApp number for the "Have a question first?" link, digits with country code,
+  // e.g. '919356506291'. Leave '' to hide the link.
+  whatsapp: '',
+
+  // Prices shown on the page (your backend decides what is actually charged).
+  price: 199,
+  anchorPrice: 999,      // struck-through price. Must be a real earlier price (consumer law).
+  bumpPrice: 499,
+
+  // Tag that marks payments from THIS page in Razorpay (payment notes) and in the CAPI Worker.
+  source: 'thv-lp-varB-forma-dark'
+};
+</script>
+
+<style>
+/* ===== Thavira LP · Variation B ("Forma" style, black): condensed display + mono body, dot grid, hairline grid layout, tactile cards ===== */
+:root{--bg:#0a0a0b;--bg2:#121214;--tile:#18181b;--ink:#f4f4f2;--muted:#8d8d93;--dim:#5c5c63;--line:#232327;--amber:#ffb21e;--amber2:#ff8a00;--pink:#ff3d8b;--cyan:#1ab8ff;--green:#3fd68a;--red:#ff5a4e;--mono:"Azeret Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--disp:Archivo,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--bg)}
+body{font:400 13.5px/1.65 var(--mono);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+img,video{display:block;max-width:100%;height:auto}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--disp);font-stretch:72%;font-weight:300;color:var(--ink);letter-spacing:-.01em}
+h1 b,h2 b,h3 b{font-weight:800;font-stretch:80%}
+.frame{max-width:520px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);position:relative}
+.wrap{padding:0 16px}
+section{position:relative;padding:52px 0;border-top:1px solid var(--line)}
+.grid{background-image:radial-gradient(circle,#27272c 1px,transparent 1.2px);background-size:16px 16px}
+h2{font-size:clamp(32px,9.6vw,42px);line-height:1.02;text-align:center;margin-bottom:14px}
+h2 .sq,h3 .sq{display:inline-block;width:.32em;height:.32em;margin-right:.28em;vertical-align:.18em;background:var(--pink)}
+h3.sh{font-size:clamp(26px,7.6vw,32px);line-height:1.05;text-align:center;margin:44px 0 6px}
+.sub2{color:var(--muted);text-align:center;max-width:380px;margin:0 auto}
+.k{font:500 11.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+
+/* CTA: amber block, uppercase mono, tracked */
+.cta{display:block;width:100%;border:0;border-radius:4px;padding:17px 14px;margin-top:26px;background:linear-gradient(180deg,#ffc93d,var(--amber2));color:#1a1206;font:600 clamp(10.5px,3.05vw,13px)/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 12px 28px -14px rgba(255,138,0,.7);transition:transform .15s,filter .2s}
+.cta:active{transform:translateY(1px)}
+.cta:hover{filter:brightness(1.06)}
+.cta[disabled]{opacity:.7;cursor:wait}
+
+/* nav pill */
+.top{position:relative;z-index:5;padding:12px 10px 0}
+.navpill{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:500px;margin:0 auto;background:rgba(24,24,27,.85);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px}
+.navpill img{height:34px;width:auto;filter:brightness(0) invert(1);opacity:.92}
+.tag{font:500 9.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;text-align:center;background:var(--ink);color:#111;border-radius:999px;padding:7px 12px}
+
+/* hero */
+.hero{border-top:0;padding:30px 0 44px;overflow:hidden}
+.conf{position:absolute;width:11px;height:11px;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(12deg)}}
+.hero .wrap{position:relative;z-index:1;text-align:center}
+.hero h1{font-size:clamp(40px,11.6vw,54px);line-height:.95;margin:4px 0 14px}
+.hero h1 .g{display:block;font-size:.56em;line-height:1.05;margin-top:12px;color:var(--amber)}
+.hero .lead{color:var(--muted);max-width:360px;margin:0 auto}
+.ctaline{margin-top:14px;font-size:11px;letter-spacing:.06em;color:var(--dim);text-align:center}
+.trusted{margin-top:6px;font-size:12px;color:var(--muted);text-align:center}
+.trusted b{color:var(--green);font-weight:500}
+
+/* app window with orbit */
+.win{margin:18px -4px 18px;border-radius:14px;background:#111113;border:1px solid #2a2a2f;box-shadow:0 30px 60px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.03) inset;overflow:hidden}
+.winbar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.winbar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.winbar i+i{background:#febc2e}.winbar i+i+i{background:#28c840}
+.orbit{--W:min(calc(100vw - 44px),370px);--R:calc(var(--W) / 2 - 50px);--D:calc(var(--R) * 2 - 64px);position:relative;width:var(--W);height:calc(var(--R) * 2 + 40px);margin:0 auto}
+.ov{position:absolute;left:50%;top:50%;width:var(--D);aspect-ratio:1/1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px #2e2e33,0 0 0 8px #151517,0 0 0 9px #2a2a2f,0 0 60px 6px rgba(63,214,138,.16)}
+.ov video{width:100%;height:100%;object-fit:cover;background:#ddd url(images/gut-relief-poster.webp) center/cover}
+.otrack{position:absolute;left:50%;top:50%;width:0;height:0;animation:oSpin 24s linear infinite}
+.otrack::before{content:"";position:absolute;left:calc(var(--R) * -1);top:calc(var(--R) * -1);width:calc(var(--R) * 2);height:calc(var(--R) * 2);border-radius:50%;border:1px dashed #34343a}
+.ob{position:absolute;left:0;top:0;transform:rotate(var(--a)) translateY(calc(var(--R) * -1)) rotate(calc(var(--a) * -1))}
+.ob i{display:inline-flex;align-items:center;gap:6px;font:500 10.5px/1 var(--mono);font-style:normal;letter-spacing:.02em;white-space:nowrap;color:var(--ink);background:#1c1c20;border:1px solid #303036;border-radius:6px;padding:7px 9px;box-shadow:0 10px 18px -10px #000;transform:translate(-50%,-50%);animation:oUp 24s linear infinite}
+.ob i::before{content:"";width:7px;height:7px;background:var(--c,var(--amber))}
+@keyframes oSpin{to{transform:rotate(360deg)}}
+@keyframes oUp{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
+
+/* rails */
+.rail{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start}
+
+/* doctors */
+.doccard{flex:0 0 78%;border-right:1px solid var(--line);padding:14px}
+.doccard img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:10px;filter:saturate(.9)}
+.doccard div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-top:12px}
+.doccard b{font:800 24px/1 var(--disp);font-stretch:78%}
+.doccard .r{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.badge{flex:none;font:500 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--green);border:1px solid rgba(63,214,138,.4);border-radius:4px;padding:5px 7px}
+
+/* steps: numbered feature rows */
+.feat{list-style:none;margin:22px -16px 0;border-top:1px solid var(--line)}
+.feat li{border-bottom:1px solid var(--line);padding:18px 16px 20px}
+.feat .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.feat b{font:300 27px/1.05 var(--disp);font-stretch:72%}
+.feat .no{font-size:12px;color:var(--dim)}
+.feat p{color:var(--muted);margin-top:6px}
+.tilecard{margin-top:14px;border-radius:12px;height:150px;overflow:hidden;position:relative;transform:rotate(-1.5deg);transition:transform .9s cubic-bezier(.2,.7,.1,1);box-shadow:0 20px 34px -18px #000}
+.in .tilecard,.tilecard.in{transform:rotate(0)}
+.tilecard img,.tilecard svg{width:100%;height:100%;object-fit:cover}
+.tilecard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.35))}
+
+/* proof */
+.chat{flex:0 0 82%;border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column}
+.chat .meta{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--muted);margin-bottom:10px}
+.chat .meta b{color:var(--ink);font-weight:500}
+.chat img{flex:1;width:100%;max-height:290px;object-fit:contain;background:#efeae2;border-radius:10px;border:1px solid #2a2a2f}
+.chat figcaption{display:none}
+.stories{gap:12px;padding:14px 16px;border:0}
+.story{flex:0 0 60%;position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#111;border:1px solid #2a2a2f}
+.story iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vary{margin-top:10px;font-size:11px;color:var(--dim);text-align:center}
+.roll{display:inline-block;height:1em;overflow:hidden;vertical-align:bottom;line-height:1}
+.roll i{display:block;font-style:normal;transition:transform 1.6s cubic-bezier(.2,.7,.1,1)}
+.roll i b{display:block;height:1em;font-weight:inherit}
+
+/* situations: list rows */
+.sits{list-style:none;margin:22px -16px 0;border-top:1px solid var(--line)}
+.sits li{display:grid;grid-template-columns:24px 60px 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 16px;color:var(--ink)}
+.sits .no{font-size:11px;color:var(--dim)}
+.sits img{width:60px;height:60px;border-radius:8px;object-fit:cover;filter:grayscale(.15)}
+
+/* receipt (mono) */
+.kick{display:block;text-align:center;margin-bottom:10px}
+.rcpt{margin:22px auto 0;max-width:380px;background:#f3f1ea;color:#1b1b1b;padding:18px 18px 22px;position:relative;transform:rotate(-1deg);box-shadow:0 24px 40px -18px #000;font-size:12.5px}
+.rcpt::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:linear-gradient(-45deg,transparent 6px,#f3f1ea 6px) 0 0/12px 10px repeat-x,linear-gradient(45deg,transparent 6px,#f3f1ea 6px) 0 0/12px 10px repeat-x}
+.rcpt .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #b9b5aa}
+.rcpt .row b{display:block;font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+.rcpt .row span{color:#6c6a63;font-size:11.5px}
+.rcpt .row em{font-style:normal;color:#6c6a63}
+.rcpt .tot{padding-top:14px;text-align:center}
+.rcpt .tot small{display:block;letter-spacing:.16em;font-weight:600}
+.rcpt .tot strong{display:block;font:800 clamp(30px,9vw,38px)/1.1 var(--disp);font-stretch:75%;color:#d1322a;margin:6px 0}
+.rcpt .tot p{color:#55534d;font-size:12px}
+.before{margin-top:34px;font:300 clamp(22px,6.4vw,27px)/1.15 var(--disp);font-stretch:74%;text-align:center}
+.sr .w{color:#3a3a40;transition:color .25s}
+.sr .w.on{color:var(--ink)}
+.sr b .w.on{color:var(--amber)}
+.gcard{margin-top:22px;border-radius:12px;padding:18px;background:linear-gradient(160deg,#2c7a4f,#123b26);box-shadow:0 20px 34px -18px #000,0 1px 0 rgba(255,255,255,.15) inset}
+.gcard .h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.gcard .h b{font:800 22px/1.1 var(--disp);font-stretch:78%}
+.gcard .h strong{font:800 30px var(--disp);font-stretch:78%;color:#c9ffdf}
+.gcard ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+.gcard li{font-size:12.5px;color:#e2f5ea}
+.gcard li::before{content:"[x] ";color:#9df2c2}
+.fn{margin-top:14px;font-size:10.5px;line-height:1.6;color:var(--dim)}
+
+/* FAQ, numbered, uppercase */
+.faq .list{margin:22px -16px 0;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 16px}
+.faq summary{list-style:none;display:grid;grid-template-columns:28px 1fr 18px;gap:10px;align-items:start;font:500 12px/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .no{color:var(--dim);letter-spacing:0}
+.faq summary::after{content:"";width:9px;height:9px;margin-top:5px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(225deg)}
+.faq details p{margin:10px 0 0 38px;color:var(--muted)}
+
+/* final card */
+.finalcard{margin-top:44px;border-radius:14px;padding:34px 18px 26px;text-align:center;background:radial-gradient(circle,rgba(255,255,255,.18) 1px,transparent 1.3px) 0 0/16px 16px,linear-gradient(180deg,#1d4ed8,#3b82f6);box-shadow:0 30px 50px -24px rgba(29,78,216,.7)}
+.finalcard h3{font-size:clamp(30px,8.8vw,38px);line-height:1;margin:0}
+.finalcard .cta{padding:16px 8px;letter-spacing:.08em}
+.secureline{margin-top:14px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#dbe6ff}
+
+footer{border-top:1px solid var(--line);padding:30px 0 36px;font-size:11.5px;line-height:1.7;color:var(--muted)}
+footer .brand{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+footer .brand img{height:34px;width:auto;filter:brightness(0) invert(1);opacity:.9}
+footer .emg{margin:14px 0;border:1px solid rgba(255,90,78,.45);color:#ff9b93;border-radius:8px;padding:12px}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0;text-transform:uppercase;letter-spacing:.1em;font-size:10.5px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+
+/* sticky: floating pill like the nav */
+.sticky{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;max-width:500px;margin:0 auto;background:rgba(24,24,27,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid #2c2c31;border-radius:14px;padding:7px 7px 7px 14px;box-shadow:0 18px 40px -16px #000;transform:translateY(140%);transition:transform .3s ease}
+.sticky.on{transform:none}
+.sticky .in{display:flex;align-items:center;gap:12px}
+.sticky .p{line-height:1.15;flex:none}
+.sticky .p b{display:block;font:800 23px var(--disp);font-stretch:78%}
+.sticky .p span{font-size:10.5px;color:var(--muted)}
+.sticky .cta{margin:0;padding:14px 12px;box-shadow:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.1,1)}
+.js .rv.in{opacity:1;transform:none}
+
+/* checkout sheet (same form), dark */
+.sheet-bg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.65);opacity:0;pointer-events:none;transition:opacity .25s}
+.sheet-bg.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:94vh;overflow-y:auto;background:#141416;border:1px solid #2a2a2f;border-bottom:0;border-radius:18px 18px 0 0;padding:8px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:540px;margin:0 auto;color:var(--ink)}
+.sheet.on{transform:none}
+.grab{width:42px;height:4px;border-radius:9px;background:#3a3a40;margin:4px auto 12px}
+.sheet h3{font:800 26px/1.1 var(--disp);font-stretch:78%;margin-bottom:4px}
+.sheet .sub{font-size:12px;color:var(--muted);margin-bottom:14px}
+.x{position:absolute;right:14px;top:14px;width:34px;height:34px;border:1px solid #2f2f35;border-radius:8px;background:#1c1c20;font-size:18px;color:var(--ink)}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.f input,.f select{width:100%;font:16px var(--mono);color:var(--ink);padding:13px 12px;border:1px solid #2f2f35;border-radius:8px;background:#0e0e10;-webkit-appearance:none;appearance:none}
+.f input:focus,.f select:focus{border-color:var(--amber);outline:none;box-shadow:0 0 0 3px rgba(255,178,30,.18)}
+.f .bad{border-color:var(--red)}
+.phn{display:grid;grid-template-columns:100px 1fr;gap:8px}
+.note{font-size:11.5px;line-height:1.55;color:var(--muted);border:1px dashed #2f2f35;border-radius:8px;padding:10px 12px;margin:4px 0 12px}
+.bump{display:flex;gap:12px;align-items:flex-start;border:1px dashed var(--amber);background:rgba(255,178,30,.07);border-radius:10px;padding:12px;margin-bottom:12px;cursor:pointer}
+.bump input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--amber)}
+.bump b{display:block;font-size:13px;color:var(--ink)}
+.bump span{font-size:12px;line-height:1.5;color:var(--muted)}
+.sum{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.sum b{font:800 28px var(--disp);font-stretch:78%;letter-spacing:0}
+.err{color:var(--red);font-size:12px;min-height:18px;margin-bottom:6px}
+.sheet .cta{margin-top:0}
+.secure{text-align:center;font-size:10.5px;color:var(--dim);margin-top:10px}
+.toast{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.7);padding:20px}
+.toast.on{display:flex}
+.toast div{background:#141416;border:1px solid #2a2a2f;border-radius:14px;padding:24px 20px;max-width:360px;text-align:center;color:var(--ink)}
+@media (max-width:374px){.cta{letter-spacing:.08em;font-size:11px}}
+@media (min-width:768px){.doccard{flex-basis:46%}.chat{flex-basis:56%}.story{flex-basis:36%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}.sr .w{color:var(--ink)}.tilecard{transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<div class="frame">
+
+<header class="top">
+  <div class="navpill">
+    <img src="images/thavira-logo.webp" alt="Thavira Health" width="69" height="54">
+    <span class="tag">Personalised 1:1<br>Gut Clarity Consultation</span>
+  </div>
+</header>
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero grid" id="top">
+  <i class="conf" style="right:22px;top:18px;background:var(--amber)"></i>
+  <i class="conf" style="left:8px;top:210px;background:var(--cyan);animation-delay:-1.4s"></i>
+  <i class="conf" style="right:12px;top:330px;background:var(--pink);animation-delay:-2.6s"></i>
+  <div class="wrap">
+    <h1 class="rv">Tired of Your <b>Gut Issues</b> Coming Back?<span class="g">It’s Time to Work Towards <b>Permanent Relief.</b></span></h1>
+    <div class="win rv">
+      <div class="winbar"><i></i><i></i><i></i></div>
+      <div class="orbit grid">
+        <div class="ov"><video autoplay muted loop playsinline preload="auto" poster="images/gut-relief-poster.webp" aria-label="Animation: Thavira calms an inflamed digestive system" disablepictureinpicture>
+          <source src="images/gut-relief.webm" type="video/webm"><source src="images/gut-relief.mp4" type="video/mp4"></video></div>
+        <div class="otrack" aria-label="Gut issues we look at: Acidity / GERD, IBS, SIBO, H. pylori, Bloating, Constipation">
+          <span class="ob" style="--a:0deg;--c:var(--amber)"><i>Acidity / GERD</i></span>
+          <span class="ob" style="--a:60deg;--c:var(--pink)"><i>IBS</i></span>
+          <span class="ob" style="--a:120deg;--c:var(--cyan)"><i>SIBO</i></span>
+          <span class="ob" style="--a:180deg;--c:var(--green)"><i>H. pylori</i></span>
+          <span class="ob" style="--a:240deg;--c:var(--amber)"><i>Bloating</i></span>
+          <span class="ob" style="--a:300deg;--c:var(--pink)"><i>Constipation</i></span>
+        </div>
+      </div>
+    </div>
+    <p class="lead rv">Book a 1:1 Gut Clarity Call with Thavira’s doctors to understand what’s behind your recurring gut issues and how to begin addressing them.</p>
+    <button class="cta" type="button" data-buy="hero">Book My Gut Clarity Call — <span data-price>₹199</span></button>
+    <p class="ctaline">1:1 Doctor Consultation · From the Comfort of Your Home</p>
+    <p class="trusted"><b>✓</b> Trusted by 5,000+ people</p>
+  </div>
+</section>
+
+<!-- ============ 2. WHO YOU'LL SPEAK WITH + THE CALL ============ -->
+<section class="team2">
+  <div class="wrap">
+    <h2 class="rv"><span class="sq" style="background:var(--pink)"></span>Your Gut Deserves More Than Another <b>Generic</b> Solution.</h2>
+    <p class="sub2 rv">Consult Thavira’s AYUSH-qualified doctors, who focus on understanding your gut and the factors behind your recurring symptoms.</p>
+    <div class="rail" id="docCards">
+      <figure class="doccard"><img src="images/rayan-560.webp" alt="Dr. Rayan" width="560" height="560" loading="lazy"><div><span><b>Dr. Rayan</b><span class="r">Founder &amp; Doctor</span></span><span class="badge">✓ AYUSH-qualified</span></div></figure>
+      <figure class="doccard"><img src="images/sinchana-560.webp" alt="Dr. Sinchana" width="560" height="560" loading="lazy"><div><span><b>Dr. Sinchana</b><span class="r">Medical Director</span></span><span class="badge">✓ AYUSH-qualified</span></div></figure>
+      <figure class="doccard"><img src="images/yash-560.webp" alt="Dr. Yash" width="560" height="560" loading="lazy"><div><span><b>Dr. Yash</b><span class="r">Medical Director</span></span><span class="badge">✓ AYUSH-qualified</span></div></figure>
+    </div>
+
+    <h3 class="sh rv"><span class="sq" style="background:var(--amber)"></span>Your First Step Towards <b>Gut Recovery</b></h3>
+    <p class="k c rv">The 3-Step Gut Clarity Call</p>
+    <ol class="feat">
+      <li class="rv"><div class="hd"><b>Symptom Mapping</b><span class="no">Step 01</span></div><p>We understand your food reactions, bowel habits, symptom timing and daily gut patterns.</p><div class="tilecard"><img src="images/step-1.webp" alt="" width="240" height="240" loading="lazy"></div></li>
+      <li class="rv"><div class="hd"><b>Root-Cause Teardown</b><span class="no">Step 02</span></div><p>We review your medical history, previous treatments, reports and remedies to identify possible underlying factors.</p><div class="tilecard"><img src="images/step-2.webp" alt="" width="240" height="240" loading="lazy"></div></li>
+      <li class="rv"><div class="hd"><b>Recovery Protocol</b><span class="no">Step 03</span></div><p>Understand how to move towards recovery with personalised, doctor-led next steps for your gut.</p><div class="tilecard" style="background:linear-gradient(160deg,#2c7a4f,#123b26)"><svg viewBox="0 0 300 150" aria-hidden="true"><g fill="rgba(0,0,0,.28)"><rect x="24" y="22" width="150" height="30" rx="6"/><rect x="64" y="62" width="170" height="30" rx="6"/><rect x="104" y="102" width="170" height="30" rx="6"/></g><g stroke="#9df2c2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M36 37l5 5 9-10M76 77l5 5 9-10"/><rect x="116" y="110" width="14" height="14" rx="3" stroke-width="2"/></g><g fill="rgba(226,245,234,.55)"><rect x="60" y="34" width="96" height="6" rx="3"/><rect x="100" y="74" width="116" height="6" rx="3"/><rect x="140" y="114" width="110" height="6" rx="3"/></g></svg></div></li>
+    </ol>
+    <button class="cta" type="button" data-buy="call">Book My Gut Clarity Call — <span data-price>₹199</span></button>
+  </div>
+</section>
+
+<!-- ============ 3. PATIENT TESTIMONIALS ============ -->
+<section class="proof">
+  <div class="wrap">
+    <h2 class="rv"><span class="sq" style="background:var(--cyan)"></span><b data-roll>5,000+</b> People Have Trusted Thavira With Their Gut Health</h2>
+    <p class="sub2 rv">Real patient stories of improved gut health and lasting relief through Thavira’s personalised care.</p>
+    <div class="rail" id="chatCards">
+      <figure class="chat"><div class="meta"><b>Acidity &amp; poor sleep</b><span>Experienced symptoms for 3 years</span></div><img src="images/chat-3.webp" alt="WhatsApp message from a Thavira patient" width="600" height="400" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Bloating &amp; poor sleep</b><span>Experienced symptoms for 4 years</span></div><img src="images/chat-7.webp" alt="WhatsApp message from a Thavira patient" width="600" height="472" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Constipation</b><span>Experienced symptoms for 6 years</span></div><img src="images/chat-4.webp" alt="WhatsApp message from a Thavira patient" width="600" height="287" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Bloating &amp; H. pylori</b><span>Experienced symptoms for 5 years</span></div><img src="images/chat-2.webp" alt="WhatsApp message from a Thavira patient" width="600" height="964" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Irregular bowels</b><span>Experienced symptoms for 3 years</span></div><img src="images/chat-9.webp" alt="WhatsApp message from a Thavira patient" width="600" height="404" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>IBS &amp; cramps</b><span>Experienced symptoms for 4 years</span></div><img src="images/chat-5.webp" alt="WhatsApp message from a Thavira patient" width="600" height="350" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Bloating &amp; pain</b><span>Experienced symptoms for 5 years</span></div><img src="images/chat-6.webp" alt="WhatsApp message from a Thavira patient" width="600" height="391" loading="lazy"></figure>
+      <figure class="chat"><div class="meta"><b>Recurring gut issues</b><span>Experienced symptoms for 4 years</span></div><img src="images/chat-8.webp" alt="WhatsApp message from a Thavira patient" width="600" height="245" loading="lazy"></figure>
+    </div>
+    <h3 class="sh rv"><span class="sq" style="background:var(--green)"></span>Hear It From <b>Our Patients</b></h3>
+    <div class="rail stories" id="vidCards">
+      <div class="story"><iframe data-src="https://player.vimeo.com/video/1226161746?share=copy&amp;fl=sv&amp;fe=ci" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Patient video 1"></iframe></div>
+      <div class="story"><iframe data-src="https://player.vimeo.com/video/1226161745?share=copy&amp;fl=sv&amp;fe=ci" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Patient video 2"></iframe></div>
+      <div class="story"><iframe data-src="https://fast.wistia.net/embed/iframe/5ye7xc403x" allow="autoplay; fullscreen" allowfullscreen title="Aditya Testimonial - H.pylori"></iframe></div>
+    </div>
+    <button class="cta" type="button" data-buy="proof">Start My Gut Recovery Journey — <span data-price>₹199</span></button>
+    <p class="vary">Individual outcomes may vary.</p>
+  </div>
+</section>
+
+<!-- ============ 4. DOES THIS SOUND LIKE YOU? ============ -->
+<section class="problem grid">
+  <div class="wrap">
+    <h2 class="rv"><span class="sq" style="background:var(--amber)"></span>Months or Years of Trying. And Your Gut <b>Still Isn’t Right?</b></h2>
+    <ul class="sits rv" style="background:var(--bg)">
+      <li><span class="no">01</span><img src="images/sit-1.webp" alt="Antacid strips on a bedside table" width="240" height="240" loading="lazy">“The moment I stop taking antacids, my acidity comes back.”</li>
+      <li><span class="no">02</span><img src="images/sit-2.webp" alt="Woman holding her stomach at the dinner table" width="240" height="240" loading="lazy">“I’ve stopped eating so many foods, but the bloating still hasn’t gone away.”</li>
+      <li><span class="no">03</span><img src="images/sit-3.webp" alt="H. pylori blood test with a lab report" width="240" height="240" loading="lazy">“My H. pylori treatment is over, but the discomfort is still there.”</li>
+      <li><span class="no">04</span><img src="images/sit-4.webp" alt="Woman at her office desk holding her stomach" width="240" height="240" loading="lazy">“My gut decides what I eat, where I go and how I plan my day.”</li>
+      <li><span class="no">05</span><img src="images/sit-5.webp" alt="Man reading his medical report" width="240" height="240" loading="lazy">“My reports are normal. Then why do I still feel like this?”</li>
+    </ul>
+    <h3 class="sh sr">You Don’t Need More Guesswork. You Need a <b>Personalised Approach</b> to Your Gut.</h3>
+    <button class="cta" type="button" data-buy="relate">Book My Gut Clarity Call — <span data-price>₹199</span></button>
+  </div>
+</section>
+
+<!-- ============ 5. BEFORE YOU BOOK ANOTHER TEST ============ -->
+<section class="costsec">
+  <div class="wrap">
+    <span class="k kick rv">Before You Book Another Test</span>
+    <h2 class="rv">How Much Have You <b>Already Spent</b> Trying to Fix Your Gut?</h2>
+    <div class="rcpt rv">
+      <div class="row"><div><b>Repeated Tests &amp; Investigations</b><span>Endoscopy, SIBO, H. pylori tests</span></div></div>
+      <div class="row"><div><b>Medicines &amp; Supplements</b><span>Antacids, probiotics, digestive aids</span></div></div>
+      <div class="row"><div><b>Diet Plans &amp; Home Remedies</b><span>Food restrictions, jeera paani, isabgol and more</span></div></div>
+      <div class="tot"><small>PREVIOUS EXPENDITURE</small><strong data-roll>₹20,000–₹70,000+</strong><p>Spent by past Thavira patients trying to resolve their gut issues.</p></div>
+    </div>
+    <p class="before sr">Before spending more on another solution, understand what your gut <b>actually needs.</b></p>
+    <div class="gcard rv">
+      <div class="h"><b>Thavira’s 1:1 Gut Clarity Call</b><strong data-price>₹199</strong></div>
+      <ul><li>Personalised doctor consultation</li><li>Complete symptom &amp; history review</li><li>Root-cause-focused recovery direction</li></ul>
+    </div>
+    <button class="cta" type="button" data-buy="cost">Stop Guessing. Book My Call — <span data-price>₹199</span></button>
+    <p class="fn">Based on previous patient expenditure data shared by Thavira. Individual expenditure varies. Further medical tests may be recommended if required.</p>
+  </div>
+</section>
+
+<!-- ============ 6. FAQ ============ -->
+<section class="faq">
+  <div class="wrap">
+    <h2 class="rv"><span class="sq" style="background:var(--amber)"></span>Still Have <b>Questions?</b></h2>
+    <div class="list">
+      <details><summary><span class="no">01</span><span>Is this a treatment programme or a consultation?</span></summary><p>The ₹199 Gut Clarity Call is a 1:1 consultation where we understand your gut health, review your history and guide you towards the appropriate next steps for recovery.</p></details>
+      <details><summary><span class="no">02</span><span>Will I speak directly with an expert?</span></summary><p>Yes. After booking, Thavira’s team will contact you to confirm your consultation slot with a qualified doctor.</p></details>
+      <details><summary><span class="no">03</span><span>I’ve already tried medicines, Ayurveda, probiotics and diet changes. How is this different?</span></summary><p>We review your complete gut history, symptom patterns and previous treatments to understand your individual case, instead of recommending another generic solution.</p></details>
+      <details><summary><span class="no">04</span><span>Will I have to stop my current medicines?</span></summary><p>No. Continue your prescribed medicines unless your treating doctor advises otherwise.</p></details>
+      <details><summary><span class="no">05</span><span>Is the call only for IBS, SIBO or H. pylori?</span></summary><p>No. The call is also relevant for recurring acidity, GERD, bloating, constipation, indigestion and other persistent digestive concerns.</p></details>
+      <details><summary><span class="no">06</span><span>My reports are normal, but my symptoms continue. Should I book?</span></summary><p>Yes, you can discuss your symptoms and previous reports with a Thavira doctor to understand what further evaluation or care may be appropriate.</p></details>
+    </div>
+
+    <div class="finalcard rv">
+      <h3>Take the First Step Towards <b>Permanent Gut Relief.</b></h3>
+      <button class="cta" type="button" data-buy="final">Book My Gut Clarity Call — <span data-price>₹199</span></button>
+      <p class="secureline">Online Consultation · Secure Payment · WhatsApp Confirmation</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><img src="images/thavira-logo.webp" alt="Thavira Health" width="69" height="54" loading="lazy"><span>© 2026 Thavira. All rights reserved.</span></div>
+    <p><b>Medical disclaimer:</b> The Thavira Gut Clarity Call is a consultation for gut health review and next-step direction. It does not replace in-person diagnosis or prescribed treatment. Individual outcomes vary. Do not stop, change or reduce prescribed medication without guidance from a qualified doctor.</p>
+    <p class="emg"><b>Emergency care:</b> If you have blood in your stool, black stool, sudden weight loss, are vomiting blood or have severe pain, please see a doctor in person today.</p>
+    <div class="links">
+      <a href="https://thavirahealth.com/privacy_policy.html" target="_blank" rel="noopener">Privacy Policy</a>
+      <a href="https://thavirahealth.com/terms_and_conditions.html" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+      <a href="https://thavirahealth.com/refund_policy.html" target="_blank" rel="noopener">Refund Policy</a>
+      <a href="https://thavirahealth.com/contact-us/" target="_blank" rel="noopener">Contact Us</a>
+    </div>
+    <p>Support: support@thavirahealth.com · +91 93565 06291</p>
+  </div>
+</footer>
+</div>
+
+<div class="sticky on" id="sticky">
+  <div class="in">
+    <div class="p"><b data-price>₹199</b><span>1:1 Gut Clarity Call</span></div>
+    <button class="cta" type="button" data-buy="sticky">Book My Call →</button>
+  </div>
+</div>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* fade-up reveal */
+var rv=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});rv.forEach(function(e){io.observe(e);});}else rv.forEach(function(e){e.classList.add('in');});
+/* word-by-word colour reveal tied to scroll */
+var srs=[].slice.call(document.querySelectorAll('.sr'));
+function wrapWords(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t))f.appendChild(document.createTextNode(t));else{var s=document.createElement('span');s.className='w';s.textContent=t;f.appendChild(s);}});n.replaceChild(f,c);}else if(c.nodeType===1)wrapWords(c);});}
+srs.forEach(function(el){wrapWords(el);el._w=el.querySelectorAll('.w');});
+function paint(){var vh=innerHeight;srs.forEach(function(el){var r=el.getBoundingClientRect();var p=Math.min(1,Math.max(0,(vh*0.85-r.top)/(vh*0.45)));var k=Math.round(p*el._w.length);for(var i=0;i<el._w.length;i++)el._w[i].classList.toggle('on',i<k);});}
+if(reduce)srs.forEach(function(el){for(var i=0;i<el._w.length;i++)el._w[i].classList.add('on');});else{addEventListener('scroll',paint,{passive:true});paint();}
+/* rolling digits */
+[].slice.call(document.querySelectorAll('[data-roll]')).forEach(function(el){var txt=el.textContent;el.setAttribute('aria-label',txt);var h='';for(var i=0;i<txt.length;i++){var ch=txt[i];if(/\d/.test(ch)){var col='';for(var d=0;d<=9;d++)col+='<b>'+d+'</b>';h+='<span class="roll" aria-hidden="true"><i data-d="'+ch+'">'+col+'</i></span>';}else h+='<span aria-hidden="true">'+ch+'</span>';}el.innerHTML=h;
+ var go=function(){[].slice.call(el.querySelectorAll('.roll i')).forEach(function(c,j){setTimeout(function(){c.style.transform='translateY(-'+c.getAttribute('data-d')+'em)';},j*60);});};
+ if(reduce||!('IntersectionObserver' in window))go();else{var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();o.disconnect();}},{threshold:.6});o.observe(el);}});
+/* auto-rotating rails, every second; manual swipe always works */
+if(reduce)return;
+function auto(id,ms){var b=document.getElementById(id);if(!b)return;var i=0,hold=0,stop=0,seen=0;
+ function go(){if(stop||hold||!seen||document.hidden)return;var c=b.children;i=(i+1)%c.length;b.scrollTo({left:c[i].offsetLeft-c[0].offsetLeft,behavior:'smooth'});}
+ ['touchstart','pointerdown','wheel'].forEach(function(e){b.addEventListener(e,function(){hold=1;clearTimeout(b._t);b._t=setTimeout(function(){hold=0;},6000);},{passive:true});});
+ b.addEventListener('scroll',function(){var c=b.children,m=1e9;for(var k=0;k<c.length;k++){var d=Math.abs(c[k].offsetLeft-c[0].offsetLeft-b.scrollLeft);if(d<m){m=d;i=k;}}},{passive:true});
+ addEventListener('blur',function(){setTimeout(function(){var a=document.activeElement;if(a&&a.tagName==='IFRAME'&&b.contains(a))stop=1;},0);});
+ if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;},{threshold:.4}).observe(b);else seen=1;
+ setInterval(go,ms);}
+auto('docCards',1000);auto('chatCards',1000);auto('vidCards',1000);
+})();
+</script>
+
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="grab"></div>
+  <button class="x" type="button" id="sheetX" aria-label="Close">×</button>
+  <h3 id="sheetTitle">Book your Gut Clarity Call</h3>
+  <p class="sub">Private 1:1 Gut Clarity Call · slot confirmed on WhatsApp</p>
+  <form id="bookForm" novalidate data-clarity-mask="true">
+    <div class="f"><label for="fName">Full name</label><input id="fName" name="name" autocomplete="name" required></div>
+    <div class="f"><label for="fPhone">WhatsApp number</label>
+      <div class="phn">
+        <select id="fCountry" aria-label="Country code"><option value="+91">🇮🇳 +91</option><option value="+1">🇺🇸 +1</option><option value="+971">🇦🇪 +971</option><option value="+44">🇬🇧 +44</option></select>
+        <input id="fPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="Mobile number" required>
+      </div>
+    </div>
+    <div class="f"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" inputmode="email" autocomplete="email" required></div>
+    <p class="note">Standard calls are scheduled on WhatsApp from available slots, which may not be today.</p>
+    <label class="bump" for="bumpCheck">
+      <input type="checkbox" id="bumpCheck">
+      <span><b>Add Urgent Consultation – Priority Access, +₹<span data-bump>499</span></b>Skip the waiting list and speak to a doctor sooner.</span>
+    </label>
+    <div class="sum"><span>Total today</span><b id="totalAmt">₹199</b></div>
+    <p class="err" id="formErr" role="alert"></p>
+    <button class="cta" type="submit" id="payBtn">Pay ₹199 &amp; book my call</button>
+    <p class="secure">🔒 100% secure payment via Razorpay · UPI, cards, netbanking, wallets</p>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="alertdialog" aria-live="assertive"><div id="toastBody"></div></div>
+
+<script>
+/* =====================================================================
+   Thavira LP: Meta Pixel + CAPI (deduplicated) + Razorpay checkout
+   You should not need to edit below this line. Settings are at the top.
+   ===================================================================== */
+(function () {
+  var C = window.THV || {};
+  var PRODUCT = { content_name: 'Clarity Call', content_ids: ['clarity-call'], content_type: 'product', currency: 'INR' };
+  // Never send health details (main concern, symptoms) to Meta. Only neutral product data above.
+
+  /* ---------- helpers ---------- */
+  function $(s) { return document.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function eid(p) { return p + '.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 9); }
+  function cookie(n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; }
+  function rupees(n) { return '₹' + Number(n).toLocaleString('en-IN'); }
+  function post(url, body, keep) {
+    if (!url) return Promise.resolve(null);
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: !!keep })
+      .then(function (r) { return r.json().catch(function () { return {}; }); }).catch(function () { return null; });
+  }
+
+  /* ---------- prices on page ---------- */
+  $$('[data-price]').forEach(function (e) { e.textContent = rupees(C.price); });
+  $$('[data-anchor]').forEach(function (e) { if (C.anchorPrice > C.price) e.textContent = rupees(C.anchorPrice); else e.remove(); });
+  $$('[data-bump]').forEach(function (e) { e.textContent = C.bumpPrice; });
+
+  if (C.whatsapp && $('#waLink')) { var wa = $('#waLink'); wa.href = 'https://wa.me/' + C.whatsapp.replace(/\D/g, '') + '?text=' + encodeURIComponent('Hi, I have a question about the Gut Clarity Call.'); wa.classList.add('on'); wa.addEventListener('click', function () { track('WhatsAppClick', {}); }); }
+
+  /* ---------- attribution: UTMs, Meta ad ids, fbclid -> _fbc ---------- */
+  var qs = new URLSearchParams(location.search);
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'campaign_id', 'adset_id', 'ad_id', 'placement', 'site_source'];
+  var attr = {};
+  try { attr = JSON.parse(sessionStorage.getItem('thv_attr') || '{}'); } catch (e) {}
+  var fresh = false;
+  KEYS.forEach(function (k) { if (qs.get(k)) { fresh = true; } });
+  if (fresh) { attr = {}; KEYS.forEach(function (k) { if (qs.get(k)) attr[k] = qs.get(k).slice(0, 200); }); try { sessionStorage.setItem('thv_attr', JSON.stringify(attr)); } catch (e) {} }
+  var fbclid = qs.get('fbclid') || '';
+  function fbc() {
+    var c = cookie('_fbc');
+    if (!c && fbclid) {
+      c = 'fb.1.' + Date.now() + '.' + fbclid;
+      var host = location.hostname.split('.').slice(-2).join('.');
+      document.cookie = '_fbc=' + c + '; domain=.' + host + '; path=/; max-age=7776000; SameSite=Lax';
+    }
+    return c;
+  }
+  fbc();
+  var cleanUrl = location.origin + location.pathname; // no query string: keeps ad params out of Meta's URL field
+
+  /* ---------- GTM ---------- */
+  if (C.gtmId) {
+    (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s); j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', C.gtmId);
+  }
+  window.dataLayer = window.dataLayer || [];
+
+  /* ---------- Meta Pixel ---------- */
+  !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s) }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  (C.pixelIds || []).forEach(function (id) { fbq('init', id); });
+
+  var lastIp = '';
+  /* Fire one event on the Pixel AND send the same event (same ID) to the CAPI Worker. */
+  function track(name, data, opts) {
+    opts = opts || {};
+    var id = opts.id || eid(name.toLowerCase());
+    var std = ['PageView', 'ViewContent', 'AddToCart', 'Lead', 'InitiateCheckout', 'AddPaymentInfo', 'Purchase'].indexOf(name) > -1;
+    if (window.fbq) fbq(std ? 'track' : 'trackCustom', name, data || {}, { eventID: id });
+    window.dataLayer.push({ event: 'thv_' + name, thv_event_id: id, thv_value: (data && data.value) || undefined });
+    if (C.capiUrl && !opts.browserOnly) {
+      var body = { event_name: name, event_id: id, url: cleanUrl, custom_data: data || {}, fbp: cookie('_fbp'), fbc: fbc(), user: opts.user || null, source: C.source };
+      post(C.capiUrl.replace(/\/$/, '') + '/event', body, true).then(function (r) { if (r && r.ip) lastIp = r.ip; });
+    }
+    return id;
+  }
+  function product(v, extra) { var p = {}; for (var k in PRODUCT) p[k] = PRODUCT[k]; p.value = v; p.num_items = 1; for (var x in (extra || {})) p[x] = extra[x]; return p; }
+
+  track('PageView');
+  track('ViewContent', product(C.price));
+
+  /* Engagement: 50% and 90% scroll (custom events, for audiences, never optimise on these) */
+  var depth = {};
+  addEventListener('scroll', function () {
+    var h = document.documentElement, p = (h.scrollTop + innerHeight) / h.scrollHeight;
+    [50, 90].forEach(function (d) { if (p * 100 >= d && !depth[d]) { depth[d] = 1; track('ScrollDepth', { percent: d }); } });
+    $('#sticky').classList.toggle('on', !sheetOpen);
+  }, { passive: true });
+
+  /* ---------- videos: load player only on tap ---------- */
+  $$('[data-video]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.querySelector('iframe')) return;
+      var v = b.getAttribute('data-video').split(':'), src = v[0] === 'vimeo'
+        ? 'https://player.vimeo.com/video/' + v[1] + '?autoplay=1&playsinline=1'
+        : 'https://fast.wistia.net/embed/iframe/' + v[1] + '?autoPlay=true&playsinline=true';
+      var f = document.createElement('iframe');
+      f.src = src; f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Video';
+      b.appendChild(f);
+      track('VideoPlay', { video: b.getAttribute('data-name') });
+    });
+  });
+
+  /* ---------- checkout sheet ---------- */
+  var sheet = $('#sheet'), bg = $('#sheetBg'), sheetOpen = false, bump = $('#bumpCheck');
+  function total() { return C.price + (bump.checked ? C.bumpPrice : 0); }
+  function refresh() { $('#totalAmt').textContent = rupees(total()); $('#payBtn').textContent = 'Pay ' + rupees(total()) + ' & book my call'; }
+  function openSheet(pos) {
+    track('CTAClick', { position: pos });
+    track('AddToCart', product(C.price));
+    sheet.hidden = false; sheetOpen = true; $('#sticky').classList.remove('on');
+    requestAnimationFrame(function () { sheet.classList.add('on'); bg.classList.add('on'); });
+    setTimeout(function () { ($('#fName').value ? $('#fPhone') : $('#fName')).focus({ preventScroll: true }); }, 320);
+    loadRzp();
+  }
+  function closeSheet() { sheet.classList.remove('on'); bg.classList.remove('on'); sheetOpen = false; setTimeout(function () { sheet.hidden = true; }, 300); }
+  $$('[data-buy]').forEach(function (b) { b.addEventListener('click', function () { openSheet(b.getAttribute('data-buy')); }); });
+  $('#sheetX').addEventListener('click', closeSheet);
+  bg.addEventListener('click', closeSheet);
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheetOpen) closeSheet(); });
+  bump.addEventListener('change', function () { refresh(); if (bump.checked) track('AddOnSelected', product(C.bumpPrice, { content_name: 'Priority Access', content_ids: ['priority-access'] })); });
+  refresh();
+
+  var rzpP = null;
+  function loadRzp() {
+    if (window.Razorpay) return Promise.resolve();
+    if (rzpP) return rzpP;
+    rzpP = new Promise(function (ok, no) { var s = document.createElement('script'); s.src = 'https://checkout.razorpay.com/v1/checkout.js'; s.onload = ok; s.onerror = function () { rzpP = null; no(); }; document.head.appendChild(s); });
+    return rzpP;
+  }
+
+  function toast(html, ms) { $('#toastBody').innerHTML = html; $('#toast').classList.add('on'); if (ms) setTimeout(function () { $('#toast').classList.remove('on'); }, ms); }
+  $('#toast').addEventListener('click', function () { $('#toast').classList.remove('on'); });
+
+  function n8n(url, payload) { if (url) post(url, payload, true); }
+
+  $('#bookForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = $('#fName').value.trim(), email = $('#fEmail').value.trim(), cc = $('#fCountry').value;
+    var phone = $('#fPhone').value.replace(/\D/g, '');
+    if (cc === '+91' && phone.length === 12 && phone.indexOf('91') === 0) phone = phone.slice(2);
+    if (cc === '+91' && phone.length === 11 && phone[0] === '0') phone = phone.slice(1);
+    ['#fName', '#fPhone', '#fEmail'].forEach(function (s) { $(s).classList.remove('bad'); });
+    var err = '';
+    if (name.length < 2) { err = 'Please enter your name.'; $('#fName').classList.add('bad'); }
+    else if (cc === '+91' ? !/^[6-9]\d{9}$/.test(phone) : !/^\d{6,14}$/.test(phone)) { err = 'Please enter a valid WhatsApp number.'; $('#fPhone').classList.add('bad'); }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err = 'Please enter a valid email.'; $('#fEmail').classList.add('bad'); }
+    $('#formErr').textContent = err;
+    if (err) return;
+
+    var btn = $('#payBtn'); btn.disabled = true; btn.textContent = 'Opening secure payment…';
+    var full = cc + phone, parts = name.toLowerCase().split(/\s+/);
+    var user = { em: email.toLowerCase(), ph: full.replace(/\D/g, ''), fn: parts[0], ln: parts.length > 1 ? parts[parts.length - 1] : '' };
+    // Advanced matching on the browser Pixel (Meta hashes these in the browser)
+    (C.pixelIds || []).forEach(function (id) { fbq('init', id, { em: user.em, ph: user.ph, fn: user.fn, ln: user.ln || undefined }); });
+    track('Lead', product(total()), { user: user });
+
+    var a = attr;
+    var orderReq = {
+      name: name, email: email, phone: full, bump: bump.checked,
+      fbc: fbc(), fbp: cookie('_fbp'), fbclid: fbclid, source_url: location.href,
+      utm_source: a.utm_source || '', utm_medium: a.utm_medium || '', utm_campaign: a.utm_campaign || '',
+      utm_content: a.utm_content || '', utm_term: a.utm_term || '', utm_id: a.utm_id || a.campaign_id || ''
+    };
+    if (!C.orderApi) { btn.disabled = false; refresh(); $('#formErr').textContent = 'Preview only: payment is switched off on this copy of the page.'; return; }
+    Promise.all([post(C.orderApi, orderReq), loadRzp().catch(function () {})]).then(function (r) {
+      var order = r[0];
+      btn.disabled = false; refresh();
+      if (!order || !order.order_id || !window.Razorpay) {
+        $('#formErr').textContent = (order && order.error) || 'Could not start payment. Please check your internet and try again.';
+        track('CheckoutError', { reason: order ? 'order' : 'network' }, { browserOnly: true });
+        return;
+      }
+      var value = Math.round(order.amount) / 100;
+      var base = {
+        name: name, email: email, phone: full, bump: bump.checked, amount: order.amount, order_id: order.order_id,
+        product_code: order.product_code, fbclid: fbclid, source_url: location.href,
+        utm_source: orderReq.utm_source, utm_medium: orderReq.utm_medium, utm_campaign: orderReq.utm_campaign,
+        utm_content: orderReq.utm_content, utm_term: orderReq.utm_term, utm_id: orderReq.utm_id, lp: C.source
+      };
+      n8n(C.n8nPendingUrl, Object.assign({ payment_status: 'pending' }, base));
+      track('InitiateCheckout', product(value, { num_items: bump.checked ? 2 : 1 }), { user: user });
+
+      var paid = false;
+      var rzp = new window.Razorpay({
+        key: order.key_id, amount: order.amount, currency: 'INR', order_id: order.order_id,
+        name: 'Thavira', description: 'Gut Clarity Call' + (bump.checked ? ' + Priority Access' : ''),
+        prefill: { name: order.name || name, email: order.email || email, contact: order.contact || full },
+        readonly: { name: true, email: true, contact: true },
+        theme: { color: '#314528' },
+        // Saved on the payment in Razorpay. The CAPI Worker reads these to match the buyer to the ad click.
+        notes: {
+          lp: C.source, fbp: cookie('_fbp').slice(0, 120), fbc: fbc().slice(0, 250), ua: navigator.userAgent.slice(0, 250),
+          ip: lastIp, page: cleanUrl.slice(0, 250), fn: user.fn.slice(0, 60), ln: (user.ln || '').slice(0, 60),
+          utm_campaign: orderReq.utm_campaign.slice(0, 200), utm_content: orderReq.utm_content.slice(0, 200), ad_id: (a.ad_id || '').slice(0, 60)
+        },
+        handler: function (resp) {
+          paid = true;
+          // Same event ID as the Worker's server Purchase (the Razorpay payment ID), so Meta counts it once.
+          track('Purchase', product(value, { num_items: bump.checked ? 2 : 1, order_id: order.order_id }), { id: resp.razorpay_payment_id, browserOnly: true });
+          n8n(C.n8nSuccessUrl, Object.assign({ payment_status: 'success', razorpay_payment_id: resp.razorpay_payment_id }, base));
+          closeSheet();
+          toast('<h3 style="font-size:20px;margin-bottom:6px">Payment received ✅</h3><p>Taking you to your booking confirmation…</p>');
+          setTimeout(function () { location.href = C.thankYouUrl; }, 1200);
+        },
+        modal: { ondismiss: function () { if (!paid) track('CheckoutClosed', { value: value, currency: 'INR' }); } }
+      });
+      rzp.on('payment.failed', function (resp) {
+        var er = resp.error || {};
+        track('PaymentFailed', { reason: (er.reason || er.code || '').slice(0, 60) });
+        n8n(C.n8nPendingUrl, Object.assign({ payment_status: 'failed', razorpay_payment_id: (er.metadata && er.metadata.payment_id) || '', failure_code: er.code || '', failure_reason: er.description || '' }, base));
+      });
+      rzp.open();
+    });
+  });
+
+  // chain swipe dots
+  (function () {
+    var box = $('#chainCards'), dots = $$('#chainDots i'); if (!box || !dots.length) return;
+    box.addEventListener('scroll', function () {
+      var cards = box.children, mid = box.scrollLeft + box.clientWidth / 2, best = 0, bd = 1e9;
+      for (var i = 0; i < cards.length; i++) { var c = cards[i], d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } }
+      dots.forEach(function (d, i) { d.className = i === best ? 'on' : ''; });
+    }, { passive: true });
+  })();
+
+  // patient videos (same embeds as the live page), loaded when scrolled near
+  (function () {
+    var fr = $$('.story iframe[data-src]');
+    function go(f) { if (!f.getAttribute('src')) f.setAttribute('src', f.getAttribute('data-src')); }
+    if (!('IntersectionObserver' in window)) { fr.forEach(go); return; }
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { go(e.target); io.unobserve(e.target); } }); }, { rootMargin: '300px' });
+    fr.forEach(function (f) { io.observe(f); });
+  })();
+})();
+</script>
+</body>
+</html>
